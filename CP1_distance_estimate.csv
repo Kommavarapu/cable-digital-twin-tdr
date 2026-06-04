@@ -1,0 +1,2 @@
+LineLength_km,ActualFault_km,ExpectedDelay_us,MeasuredReflectionTime_us,MeasuredDelay_us,EstimatedFault_km,AbsoluteError_km,PercentageError,ReflectionPeak_A
+2,0.8,10,15.9029012820507,10.9029012820507,0.87223210256406,0.0722321025640597,9.02901282050746,0.009320542359207
