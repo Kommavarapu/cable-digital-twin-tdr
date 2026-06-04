@@ -1,0 +1,2 @@
+LineLength_km,ActualPD_km,ExpectedDirectArrival_us,ExpectedSeparation_us,ExpectedReflectedArrival_us,MeasuredDirectArrival_us,MeasuredReflectedArrival_us,MeasuredSeparation_us,EstimatedPD_km,AbsoluteError_km,PercentageError,DirectPeak_A,ReflectedPeak_A
+2,0.8,10,15,25,10.8112946048802,26.4076078576002,15.59631325272,0.752294939782397,0.0477050602176026,5.96313252720032,0.000504058033592942,0.000371360009452679
